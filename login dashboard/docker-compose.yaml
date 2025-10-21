@@ -1,0 +1,7 @@
+services:
+  login-app-v2:
+    build: .
+    container_name: login-app-v2
+    ports:
+      - "8081:8081"
+    image: login-dashboard
